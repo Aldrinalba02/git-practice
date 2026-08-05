@@ -1,0 +1,2 @@
+Este es mi primer archivo en Git.
+Estoy aprendiendo a usar control de versiones.
